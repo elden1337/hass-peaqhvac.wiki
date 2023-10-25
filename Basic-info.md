@@ -1,5 +1,5 @@
 
-### Heating
+## Heating
 
 _Peaqhvac determines the current curve offset by looking at a multitude of factors:_
 
@@ -15,10 +15,10 @@ _Peaqhvac determines the current curve offset by looking at a multitude of facto
 The basic takeaway from this is that while Peaqhvac follows the price curves set, that's just one of many factors that go into setting the temperature. The goal for peaqhvac is to combine a temp as close (and even) to your desired temp, while acting to lower the cost based on price curve and peak-shaving factors.
 Another obvious takeaway from this is that no matter the setup, Peaqhvac will let the heatpump and your curve there decide how much to heat. This means that even if the price is higher at hour x than y, the pump may run if the settings in it requires heat.
 
-##### Best practice setup
+### Best practice setup
 Find a heating curve which works in your house at offset 0.
 
-### Water
+## Water
 
 _tba_
 
@@ -26,7 +26,7 @@ _tba_
 - **Demand:** tba
 - **DemandHours / NonHours** _(beta)_**:** tba
 
-### Ventilation
+## Ventilation
 
 _Peaqhvac will in some cases manipulate your ventilation. The following cases may occur and is no error_
 
